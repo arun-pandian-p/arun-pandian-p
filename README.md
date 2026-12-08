@@ -205,16 +205,16 @@ I focus on clean architecture, data modeling, testing, and shipping production-r
 <!-- PINNED:START -->
 | Project | What it is | Stack | Stars | Last push |
 |---|---|---|---|---|
-| [**arun-pandian-p**](https://github.com/arun-pandian-p/arun-pandian-p) | — | Python | 0 | 2026-12-06 |
+| [**arun-pandian-p**](https://github.com/arun-pandian-p/arun-pandian-p) | — | Python | 0 | 2026-12-08 |
 | [**test**](https://github.com/arun-pandian-p/test) | Improve frontend design skills through building a personal portfolio. | CSS | 0 | 2026-12-01 |
-| [**arunpandian.online**](https://github.com/arun-pandian-p/arunpandian.online) | — | TypeScript | 0 | 2026-11-26 |
 | [**Student-Management**](https://github.com/arun-pandian-p/Student-Management) | A Student Management System built using PHP, MySQL, HTML, CSS, and JavaScript to manage student information through a si | PHP | 0 | 2026-11-09 |
 | [**bookstore**](https://github.com/arun-pandian-p/bookstore) | BookSky is a simple interactive book management application built with HTML, CSS, and Vanilla JavaScript. Users can add, | CSS | 0 | 2026-11-08 |
 | [**xai-seizure-prediction-dashboard**](https://github.com/arun-pandian-p/xai-seizure-prediction-dashboard) | Explainable AI healthcare application for EEG-based seizure prediction, combining deep learning models with feature attr | Python | 0 | 2026-11-05 |
 | [**blog.arunpandian.online**](https://github.com/arun-pandian-p/blog.arunpandian.online) | — | TypeScript | 0 | 2026-11-01 |
-| [**Zappy**](https://github.com/arun-pandian-p/Zappy) | Multi-tenant restaurant SaaS platform featuring QR digital menus, table management, order processing, real-time kitchen  | TypeScript | 1 | 2026-10-31 |
 | [**OOPS-problems**](https://github.com/arun-pandian-p/OOPS-problems) | — | Java | 0 | 2026-10-30 |
 | [**IT-Helpdesk-and-incident-Management-System**](https://github.com/arun-pandian-p/IT-Helpdesk-and-incident-Management-System) | Enterprise IT service management platform featuring incident tracking, ticket lifecycle workflows, SLA monitoring, role- | TypeScript | 0 | 2026-10-23 |
+| [**Ap-Desktop**](https://github.com/arun-pandian-p/Ap-Desktop) | — | TypeScript | 0 | 2026-10-20 |
+| [**yuva**](https://github.com/arun-pandian-p/yuva) | — | Python | 0 | 2026-10-11 |
 <!-- PINNED:END -->
 
 - [**Carpe Diem**](https://github.com/carpediemtechofficial-oss/carpedium): TypeScript · Organization repository
@@ -232,7 +232,6 @@ I focus on clean architecture, data modeling, testing, and shipping production-r
 
 <!-- ACTIVITY:START -->
 - **[xai-seizure-prediction-dashboard](https://github.com/arun-pandian-p/xai-seizure-prediction-dashboard)** — [major update ui/ux](https://github.com/arun-pandian-p/xai-seizure-prediction-dashboard/commit/c1db5cdc5142be1e5caf5b6ef2dec54b0f17c358) · `c1db5cd` · 2026-11-05
-- **[Zappy](https://github.com/arun-pandian-p/Zappy)** — [Completed phase 2 and 3](https://github.com/arun-pandian-p/Zappy/commit/467b154bd481f4b4038f198756b524bb88259643) · `467b154` · 2026-10-30
 - **[IT-Helpdesk-and-incident-Management-System](https://github.com/arun-pandian-p/IT-Helpdesk-and-incident-Management-System)** — [Create maven.yml](https://github.com/arun-pandian-p/IT-Helpdesk-and-incident-Management-System/commit/d05a6b903ec511528fc227bff866e80f5db5e5ce) · `d05a6b9` · 2026-10-23
 - **[Ap-Desktop](https://github.com/arun-pandian-p/Ap-Desktop)** — [release: v1.3.0 - windows-app-template reorganization, Spring Boot backend sidecar, CI/CD,](https://github.com/arun-pandian-p/Ap-Desktop/commit/dc43639f2ec16bdd7bf36df828a6213e55e4c347) · `dc43639` · 2026-10-20
 - **[carpedium](https://github.com/carpediemtechofficial-oss/carpedium)** — [chore: organize directory structure and update alert UI](https://github.com/carpediemtechofficial-oss/carpedium/commit/20276922e4217e361e449285628c21d0a5cbb8ba) · `2027692` · 2026-07-13
@@ -311,7 +310,7 @@ I focus on clean architecture, data modeling, testing, and shipping production-r
 
 <sub>_Last refreshed:_</sub>
 <!-- UPDATED:START -->
-<sub>_Last refreshed: 06 Dec 2026, 20:05 UTC_</sub>
+<sub>_Last refreshed: 08 Dec 2026, 17:54 UTC_</sub>
 <!-- UPDATED:END -->
 
 </div>
