@@ -207,14 +207,14 @@ I focus on clean architecture, data modeling, testing, and shipping production-r
 |---|---|---|---|---|
 | [**arun-pandian-p**](https://github.com/arun-pandian-p/arun-pandian-p) | — | Python | 0 | 2026-12-08 |
 | [**test**](https://github.com/arun-pandian-p/test) | Improve frontend design skills through building a personal portfolio. | CSS | 0 | 2026-12-01 |
-| [**Student-Management**](https://github.com/arun-pandian-p/Student-Management) | A Student Management System built using PHP, MySQL, HTML, CSS, and JavaScript to manage student information through a si | PHP | 0 | 2026-11-09 |
 | [**bookstore**](https://github.com/arun-pandian-p/bookstore) | BookSky is a simple interactive book management application built with HTML, CSS, and Vanilla JavaScript. Users can add, | CSS | 0 | 2026-11-08 |
 | [**xai-seizure-prediction-dashboard**](https://github.com/arun-pandian-p/xai-seizure-prediction-dashboard) | Explainable AI healthcare application for EEG-based seizure prediction, combining deep learning models with feature attr | Python | 0 | 2026-11-05 |
-| [**blog.arunpandian.online**](https://github.com/arun-pandian-p/blog.arunpandian.online) | — | TypeScript | 0 | 2026-11-01 |
 | [**OOPS-problems**](https://github.com/arun-pandian-p/OOPS-problems) | — | Java | 0 | 2026-10-30 |
 | [**IT-Helpdesk-and-incident-Management-System**](https://github.com/arun-pandian-p/IT-Helpdesk-and-incident-Management-System) | Enterprise IT service management platform featuring incident tracking, ticket lifecycle workflows, SLA monitoring, role- | TypeScript | 0 | 2026-10-23 |
 | [**Ap-Desktop**](https://github.com/arun-pandian-p/Ap-Desktop) | — | TypeScript | 0 | 2026-10-20 |
 | [**yuva**](https://github.com/arun-pandian-p/yuva) | — | Python | 0 | 2026-10-11 |
+| [**global-port-performance-analysis**](https://github.com/arun-pandian-p/global-port-performance-analysis) | — | — | 0 | 2026-08-28 |
+| [**job_market_analysis-SQL-**](https://github.com/arun-pandian-p/job_market_analysis-SQL-) | — | — | 0 | 2026-08-28 |
 <!-- PINNED:END -->
 
 - [**Carpe Diem**](https://github.com/carpediemtechofficial-oss/carpedium): TypeScript · Organization repository
@@ -310,7 +310,7 @@ I focus on clean architecture, data modeling, testing, and shipping production-r
 
 <sub>_Last refreshed:_</sub>
 <!-- UPDATED:START -->
-<sub>_Last refreshed: 08 Dec 2026, 17:54 UTC_</sub>
+<sub>_Last refreshed: 09 Dec 2026, 03:29 UTC_</sub>
 <!-- UPDATED:END -->
 
 </div>
